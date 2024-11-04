@@ -30,9 +30,9 @@ function PricingCard({ plan: { title, description, price, features, highlighted 
 					))}
 				</ul>
 			</div>
-			<button className={`aximo-pricing-btn2 ${highlighted && "active"}`}>
+			{/* <button className={`aximo-pricing-btn2 ${highlighted && "active"}`}>
 				Select the package
-			</button>
+			</button> */}
 			{/* <Link className={`aximo-pricing-btn2 ${highlighted && "active"}`} to="/pricing">
 				Select the package
 			</Link> */}
