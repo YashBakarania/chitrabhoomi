@@ -25,7 +25,7 @@ function ContactInfo() {
 							</div>
 							<div className="aximo-contact-info-data">
 								<span>Call us</span>
-								<p><a href="tel:+917226863202" style={{ color: "whitesmoke" }}>+91 72268 63202</a></p>
+								<p><a href="tel:+919033902332" style={{ color: "whitesmoke" }}>+91 90339 02332</a></p>
 							</div>
 						</div>
 					</FadeInStaggerTwoChildren>

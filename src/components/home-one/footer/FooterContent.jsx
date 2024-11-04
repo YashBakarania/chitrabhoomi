@@ -23,7 +23,7 @@ function FooterContent() {
 					<ul>
 						<li>Give us a call:</li>
 						<li>
-							<a href="tel:+91 7226863202">(+91) 72268 63202</a>
+							<a href="tel:+91 9033902332">(+91) 90339 02332</a>
 						</li>
 					</ul>
 				</div>
