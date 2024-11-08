@@ -47,7 +47,7 @@ const pricingPlanData = [
   },
   {
     id: crypto.randomUUID(),
-    title: "Gold Package",
+    title: "Gold Package ",
     price: [
       { id: 1, value: "30,000" },
       {
@@ -58,7 +58,7 @@ const pricingPlanData = [
     description:
       "Comprehensive solution maximizing visibility, engagement, and social media impact.",
     features: [
-      "15 social media ",
+      "15 social media post",
       "7 reels ",
       "Festival post or reels ",
       "Social media handling ",
