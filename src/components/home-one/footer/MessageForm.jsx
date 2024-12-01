@@ -82,7 +82,7 @@ function MessageForm() {
       <div className="aximo-form-field">
         <input
           type="tel"
-          placeholder="+088-234-6849"
+          placeholder="+91 12345 67890"
           {...register("phone", {
             required: "Phone is required.",
             pattern: {

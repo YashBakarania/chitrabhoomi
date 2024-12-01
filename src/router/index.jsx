@@ -89,43 +89,43 @@ export const router = createBrowserRouter([
 						path: "/service",
 						element: <Service />,
 					},
-					{
-						path: "/single-service",
-						element: <SingleService />,
-					},
+					// {
+					// 	path: "/single-service",
+					// 	element: <SingleService />,
+					// },
 					{
 						path: "/team",
 						element: <Team />,
 					},
-					{
-						path: "/single-team",
-						element: <SingleTeam />,
-					},
-					{
-						path: "/portfolio-one",
-						element: <PortfolioOneColumn />,
-					},
+					// {
+					// 	path: "/single-team",
+					// 	element: <SingleTeam />,
+					// },
+					// {
+					// 	path: "/portfolio-one",
+					// 	element: <PortfolioOneColumn />,
+					// },
 					{
 						path: "/portfolio",
 						element: <PortfolioTwoColumn />,
 					},
-					{
-						path: "/portfolio/savora",
-						element: <Savora />,
-					},
-					{
-						path: "/portfolio/favora",
-						element: <SinglePortfolio />,
-					},
+					// {
+					// 	path: "/portfolio/savora",
+					// 	element: <Savora />,
+					// },
+					// {
+					// 	path: "/portfolio/favora",
+					// 	element: <SinglePortfolio />,
+					// },
 					
-					{
-						path: "/portfolio/brands1",
-						element: <Brand1 />,
-					},
-					{
-						path: "/single-portfolio",
-						element: <SinglePortfolio />,
-					},
+					// {
+					// 	path: "/portfolio/brands1",
+					// 	element: <Brand1 />,
+					// },
+					// {
+					// 	path: "/single-portfolio",
+					// 	element: <SinglePortfolio />,
+					// },
 					{
 						path: "*",
 						element: <ErrorPage />,

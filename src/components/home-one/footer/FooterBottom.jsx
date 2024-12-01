@@ -22,7 +22,7 @@ function FooterBottom() {
             <a
               className="blinking-text"
               style={{ color: "#BFF747", opacity: 0.8 }}
-              href="https://harsh-react-portfolio.vercel.app/"
+              href="https://harsh-bharadiya.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
             >

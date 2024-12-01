@@ -16,10 +16,17 @@ import Team4Img from "../../assets/images/team/team4.png";
 const servicesData = [
 	{
 		id: crypto.randomUUID(),
-		title: "UI/UX Design",
+		title: "Bring Ideas to Life in 3D",
 		description:
-			"Focusing on user interface (UI) and user experience (UX) design enhance the usability and accessibility of digital products & app.",
+			"Transform concepts into immersive visuals with cutting-edge 3D animation services.",
 		icon: "icon-design-tools",
+	},
+	{
+		id: crypto.randomUUID(),
+		title: "Motion Graphics",
+		description:
+			"Creating animate graphics, videos for various purposes, including marketing and entertainment. To help sell a product or service.",
+		icon: "icon-design-thinking",
 	},
 	{
 		id: crypto.randomUUID(),
@@ -34,13 +41,6 @@ const servicesData = [
 		description:
 			"Designing and developing websites to ensure they are visually look and appealing, user-friendly, and functional your website.",
 		icon: "icon-web",
-	},
-	{
-		id: crypto.randomUUID(),
-		title: "Motion Graphics",
-		description:
-			"Creating animate graphics, videos for various purposes, including marketing and entertainment. To help sell a product or service.",
-		icon: "icon-design-thinking",
 	},
 ];
 
