@@ -8,7 +8,7 @@ function Pricing() {
 		<>
 			<BreadCrumb title="Pricing" />
 			<PricingPlan />
-			/* <Testimonial /> */
+{/* <Testimonial /> */}
 			<AutoSlider />
 			<PricingFaq />
 		</>
