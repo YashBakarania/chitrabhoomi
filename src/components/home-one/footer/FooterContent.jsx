@@ -54,7 +54,7 @@ function FooterContent() {
 						</a>
 					</li>
 					<li>
-						<a href="https://www.linkedin.com/in/yash-bakaraniya-2ba81131a/" target="_blank">
+						<a href="https://www.linkedin.com/in/chitrabhoomi-creation-408643335?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
 							<i className="icon-linkedin"></i>
 						</a>
 					</li>
