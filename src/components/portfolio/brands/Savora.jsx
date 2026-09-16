@@ -40,7 +40,7 @@ const Savora = () => {
 
   return (
     <>
-      <BreadCrumb title="Savora Project" />
+      <BreadCrumb title="3D" />
       <PortfolioDetails data={data} />
       {/* <Projects /> */}
     </>

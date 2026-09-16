@@ -36,7 +36,8 @@ import CommingSoon from "../page/utility/CommingSoon.jsx";
 import Faq from "../page/utility/Faq.jsx";
 import TestimonialPage from "../page/utility/Testimonial.jsx";
 import Brand1 from "../page/portfolio/Brands/Brand1.jsx";
-import Savora from "../components/portfolio/brands/Savora.jsx";
+import Threed from "../components/portfolio/brands/Threed.jsx";
+import Motion from "../components/portfolio/brands/Motion.jsx";
 
 export const router = createBrowserRouter([
 	{
@@ -68,7 +69,6 @@ export const router = createBrowserRouter([
 						path: "/testimonial",
 						element: <TestimonialPage />,
 					},
-
 					{
 						path: "/pricing",
 						element: <Pricing />,
@@ -89,10 +89,10 @@ export const router = createBrowserRouter([
 						path: "/service",
 						element: <Service />,
 					},
-					// {
-					// 	path: "/single-service",
-					// 	element: <SingleService />,
-					// },
+					{
+						path: "/single-service",
+						element: <SingleService />,
+					},
 					{
 						path: "/team",
 						element: <Team />,
@@ -101,31 +101,38 @@ export const router = createBrowserRouter([
 					// 	path: "/single-team",
 					// 	element: <SingleTeam />,
 					// },
-					// {
-					// 	path: "/portfolio-one",
-					// 	element: <PortfolioOneColumn />,
-					// },
 					{
 						path: "/portfolio",
 						element: <PortfolioTwoColumn />,
 					},
-					// {
-					// 	path: "/portfolio/savora",
-					// 	element: <Savora />,
-					// },
-					// {
-					// 	path: "/portfolio/favora",
-					// 	element: <SinglePortfolio />,
-					// },
-					
-					// {
-					// 	path: "/portfolio/brands1",
-					// 	element: <Brand1 />,
-					// },
-					// {
-					// 	path: "/single-portfolio",
-					// 	element: <SinglePortfolio />,
-					// },
+					{
+						path: "/portfolio/3d",
+						element: <Threed />,
+					},
+					{
+						path: "/portfolio/motion",
+						element: <Motion />,
+					},
+					{
+						path: "/portfolio/social",
+						element: <SinglePortfolio />,
+					},
+					{
+						path: "/portfolio/social-media",
+						element: <SinglePortfolio />,
+					},
+					{
+						path: "/portfolio/product-video",
+						element: <SinglePortfolio />,
+					},
+					{
+						path: "/portfolio/product-rendering",
+						element: <SinglePortfolio />,
+					},
+					{
+						path: "/portfolio/packaging",
+						element: <SinglePortfolio />,
+					},
 					{
 						path: "*",
 						element: <ErrorPage />,

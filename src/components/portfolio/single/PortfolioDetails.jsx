@@ -3,6 +3,7 @@ import Single2Img from "../../../assets/images/portfolio/p_single2.png";
 import Star2Img from "../../../assets/images/v1/star2.png";
 import FadeInRight from "../../animation/FadeInRight";
 import FadeInUp from "../../animation/FadeInUp";
+import Video from "../../home-two/video";
 const projectResolveSteps = [
 	{
 		id: crypto.randomUUID(),
@@ -31,6 +32,9 @@ function PortfolioDetails({ data }) {
 					{/* <img src={Single1Img} alt="Single" /> */}
 					<img src={details.img} alt="Single" />
 				</FadeInUp>
+				{/* <FadeInUp className="">
+					<Video />
+				</FadeInUp> */}
 				<div className="aximo-project-info-wrap">
 					<div className="aximo-project-info">
 						<h3>Client:</h3>

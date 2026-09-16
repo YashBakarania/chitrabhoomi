@@ -12,7 +12,7 @@ const portfolioListData = [
     description:
       "Transform concepts into immersive visuals with cutting-edge 3D animation services.",
     img: ThreeD,
-	tolink: "/portfolio/3d",
+    tolink: "/portfolio/3d",
   },
   {
     id: crypto.randomUUID(),
@@ -20,7 +20,7 @@ const portfolioListData = [
     description:
       "Dynamic visuals that captivate and communicate with style.",
     img: Motion,
-	tolink: "/portfolio/motion",
+    tolink: "/portfolio/motion",
   },
   {
     id: crypto.randomUUID(),
@@ -28,7 +28,31 @@ const portfolioListData = [
     description:
       "Creative posts that drive engagement and elevate your brand",
     img: Social,
-	tolink: "/portfolio/social",
+    tolink: "/portfolio/social-media",
+  },
+  {
+    id: crypto.randomUUID(),
+    title: "Scroll-Stopping Social Media Content",
+    description:
+      "Creative posts that drive engagement and elevate your brand",
+    img: Social,
+    tolink: "/portfolio/product-video",
+  },
+  {
+    id: crypto.randomUUID(),
+    title: "Scroll-Stopping Social Media Content",
+    description:
+      "Creative posts that drive engagement and elevate your brand",
+    img: Social,
+    tolink: "/portfolio/product-rendering",
+  },
+  {
+    id: crypto.randomUUID(),
+    title: "Scroll-Stopping Social Media Content",
+    description:
+      "Creative posts that drive engagement and elevate your brand",
+    img: Social,
+    tolink: "/portfolio/packaging",
   },
 ];
 function PortfolioList() {
