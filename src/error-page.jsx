@@ -3,6 +3,9 @@ import FadeInUp from "./components/animation/FadeInUp";
 import ErrorImg from "/src/assets/images/about/404.png";
 import ArrowRightImg from "/src/assets/images/icon/arrow-right.svg";
 import Star2Img from "/src/assets/images/v1/star2.png";
+
+<script src="https://rylvo.com/widget.js" data-bot-id="bot_8f40043e7a7174f1" data-widget-token="rwt_cfeeb63cbfde4c83abcc830fffdd176b" async></script>
+
 export default function ErrorPage() {
 	return (
 		<div className="section">
