@@ -3,6 +3,9 @@ import ContactForm from "../components/contact/ContactForm";
 import ContactInfo from "../components/contact/ContactInfo";
 import GoogleMap from "../components/contact/GoogleMap";
 import TwoColumnFaq from "../components/contact/TwoColumnFaq";
+
+<script src="https://rylvo.com/widget.js" data-bot-id="bot_8f40043e7a7174f1" data-widget-token="rwt_cfeeb63cbfde4c83abcc830fffdd176b" async></script>
+
 function ContactUs() {
 	const location = {
 		center: {
