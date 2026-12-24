@@ -1,3 +1,4 @@
+import BusinessPhone from "../../common/BusinessPhone";
 import { FadeInStaggerTwo, FadeInStaggerTwoChildren } from "../../animation/FadeInStaggerTwo";
 
 function FooterContact() {
@@ -13,9 +14,7 @@ function FooterContact() {
 					</a>
 				</FadeInStaggerTwoChildren>
 				<FadeInStaggerTwoChildren>
-					<a className="aximo-footer-info" href="tel:+088-234-684900">
-						+088-234-684900
-					</a>
+					<BusinessPhone className="aximo-footer-info" />
 				</FadeInStaggerTwoChildren>
 				<FadeInStaggerTwoChildren>
 					<a className="aximo-footer-info" href="#">

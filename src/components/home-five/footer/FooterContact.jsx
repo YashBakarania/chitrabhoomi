@@ -1,3 +1,5 @@
+import BusinessPhone from "../../common/BusinessPhone";
+
 function FooterContact() {
 	return (
 		<div className="aximo-footer-menu m-0">
@@ -7,10 +9,7 @@ function FooterContact() {
 			<div className="aximo-contact-info2 info3">
 				<ul>
 					<li>
-						<a href="tel:+088-234-6849">
-							<i className="icon-phone"></i>
-							+088-234-6849
-						</a>
+						<BusinessPhone showIcon />
 					</li>
 					<li>
 						<a href="mailto:example@gmail.com">

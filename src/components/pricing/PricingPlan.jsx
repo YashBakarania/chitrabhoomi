@@ -1,126 +1,116 @@
 import { useState } from "react";
 import StarImg from "../../assets/images/v1/star2.png";
-import FadeInStagger from "../animation/FadeInStagger";
 import PricingCard from "./PricingCard";
-const pricingPlanData = [
-  {
-    id: crypto.randomUUID(),
-    title: "Bronze Package",
-    price: [
-      { id: 1, value: "15,500" },
-      {
-        id: 2,
-        value: "16,500",
-      },
-    ],
-    description:
-      "Foundational content and management to boost visibility and audience engagement.",
-    features: [
-      "7 social media post ",
-      "3 reels ",
-      "Festival post or reels ",
-      "Social media handling ",
-      "₹ 1,000 paid boosting, Estimated reach and engagement 20,000 to 25,000 people",
-    ],
-    highlighted: false,
-  },
-  {
-    id: crypto.randomUUID(),
-    title: "Silver Package",
-    price: [
-      { id: 1, value: "20,000" },
-      {
-        id: 2,
-        value: "21,500",
-      },
-    ],
-    description:
-      "Enhanced posts and promotion to strengthen reach and brand presence.",
-    features: [
-      "10 social media post",
-      "4 reels ",
-      "Festival post or reels ",
-      "Social media handling ",
-      "₹ 2,000 paid boosting, Estimated reach and engagement 50,000 to 55,000 people.",
-    ],
-    highlighted: true,
-  },
-  {
-    id: crypto.randomUUID(),
-    title: "Gold Package ",
-    price: [
-      { id: 1, value: "30,000" },
-      {
-        id: 2,
-        value: "31,500",
-      },
-    ],
-    description:
-      "Comprehensive solution maximizing visibility, engagement, and social media impact.",
-    features: [
-      "15 social media post",
-      "7 reels ",
-      "Festival post or reels ",
-      "Social media handling ",
-      "₹ 3,000 paid boosting, Estimated reach and engagement 80,000 to 1,00,000 people",
-    ],
-    highlighted: false,
-  },
+import "./pricing.css";
+
+const plans = [
+	{ id: "basic", name: "Basic Growth Plan", price: "₹25,000" },
+	{ id: "standard", name: "Standard Engagement Plan", price: "₹35,000" },
+	{ id: "premium", name: "Premium Brand Domination Plan", price: "₹50,000" },
 ];
+
+// Each row follows the package order in the monthly rate sheet.
+const services = [
+	["Creative posts", "6 per month", "10 per month", "15 per month"],
+	["Instagram Reels", "1 per month", "2 per month", "4 per month"],
+	["Engaging stories", "6 per month", "10 per month", "15 per month"],
+	["Festival posts", "Major festivals", "Major festivals", "Major festivals"],
+	[
+		"Page management",
+		"Daily monitoring and basic replies",
+		"Daily monitoring and engagement replies",
+		"Daily monitoring, DMs and community engagement",
+	],
+	["Display picture (Facebook & Instagram)", "Branded design", "Branded design", "High-end branding"],
+	[
+		"Social media setup",
+		"Bio optimization and highlight covers",
+		"Full profile optimization",
+		"Complete optimization and highlight covers",
+	],
+	[
+		"Monthly calendar",
+		"Pre-planned content schedule",
+		"Pre-planned content schedule",
+		"Detailed content plan with posting times",
+	],
+	["Facebook cover design", "1 per month", "2 per month", "Weekly updates"],
+	[
+		"Full month report",
+		"Insights and performance summary",
+		"Insights with recommendations",
+		"In-depth analytics with growth strategies",
+	],
+	[
+		"Marketing strategy",
+		"Monthly growth suggestions",
+		"Detailed quarterly plan",
+		"Monthly plan and quarterly review",
+	],
+	["Meta Ads campaigns", "1 per month", "3 per month", "3 per month"],
+	[
+		"Followers campaign",
+		"Not included",
+		"Organic and paid growth strategy",
+		"Aggressive organic and paid growth",
+	],
+	["Competitor analysis", "Once per month", "Twice per month", "Weekly"],
+	[
+		"Bonus add-ons",
+		"Hashtag research",
+		"Dual-language captions and trend-based posts",
+		"Video shoots, motion graphics, SEO and influencer collaborations",
+	],
+];
+
 function PricingPlan() {
-  const frequencies = [
-    { id: 1, label: "Annually" },
-    { id: 2, label: "Monthly" },
-  ];
+	const [selected, setSelected] = useState(plans[0].id);
 
-  const [frequency, setFrequency] = useState(frequencies[0]);
+	return (
+		<section className="monthly-plans container" aria-labelledby="plans-title">
+			<div className="monthly-plans-intro">
+				<h2 id="plans-title">
+					Social media packages <img src={StarImg} alt="" />
+				</h2>
+				<p>Monthly prices exclude taxes and Meta ad spend.</p>
+			</div>
 
-  function handleChange(e) {
-    if (e.target.checked) {
-      setFrequency(frequencies[1]);
-    } else {
-      setFrequency(frequencies[0]);
-    }
-  }
+			<div className="plan-options" role="group" aria-label="Choose a monthly plan to view">
+				{plans.map((plan) => (
+					<PricingCard
+						key={plan.id}
+						plan={plan}
+						active={selected === plan.id}
+						onSelect={() => setSelected(plan.id)}
+					/>
+				))}
+			</div>
 
-  return (
-    <div className="section aximo-section-padding3">
-      <div className="container">
-        <div className="aximo-pricing-title">
-          <h2>
-            Pick from one of our
-            <span className="aximo-title-animation">
-              ready packages
-              <span className="aximo-title-icon">
-                <img src={StarImg} alt="star" />
-              </span>
-            </span>
-          </h2>
-        </div>
-        <div className="pricing-btn">
-          <label>Billed monthly</label>
-          <div className="toggle-btn">
-            <input
-              className="form-check-input btn-toggle price-deck-trigger"
-              type="checkbox"
-              onChange={handleChange}
-            />
-          </div>
-          <label>Billed annually</label>
-        </div>
-        <div className="row" id="table-price-value">
-          {pricingPlanData.map((plan, index) => (
-            <FadeInStagger
-              className="col-xl-4 col-md-6"
-              key={plan.id}
-              index={index}
-            >
-              <PricingCard plan={plan} frequency={frequency} />
-            </FadeInStagger>
-          ))}
-        </div>
-      </div>
-    </div>
-  );
+			<table className="plan-comparison" id="plan-comparison" aria-label="Monthly social media packages">
+				<thead>
+					<tr>
+						<th scope="col">Service</th>
+						{plans.map(({ id, name, price }) => (
+							<th scope="col" key={id} data-selected={selected === id}>
+								<span className="plan-name">{name}</span>
+								<span className="plan-rate">{price} <small>/ month</small></span>
+							</th>
+						))}
+					</tr>
+				</thead>
+				<tbody>
+					{services.map(([service, ...details]) => (
+						<tr key={service}>
+							<th scope="row">{service}</th>
+							{plans.map(({ id }, index) => (
+								<td key={id} data-selected={selected === id}>{details[index]}</td>
+							))}
+						</tr>
+					))}
+				</tbody>
+			</table>
+		</section>
+	);
 }
+
 export default PricingPlan;

@@ -1,3 +1,4 @@
+import BusinessPhone from "../common/BusinessPhone";
 import Call2Img from "../../assets/images/icon/call2.svg";
 import EmailImg from "../../assets/images/icon/email.svg";
 import MapImg from "../../assets/images/icon/map.svg";
@@ -25,7 +26,7 @@ function ContactInfo() {
 							</div>
 							<div className="aximo-contact-info-data">
 								<span>Call us</span>
-								<p><a href="tel:+919033902332" style={{ color: "whitesmoke" }}>+91 90339 02332</a></p>
+								<p><BusinessPhone style={{ color: "whitesmoke" }} /></p>
 							</div>
 						</div>
 					</FadeInStaggerTwoChildren>

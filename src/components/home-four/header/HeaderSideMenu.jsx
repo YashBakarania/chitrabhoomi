@@ -1,3 +1,4 @@
+import BusinessPhone from "../../common/BusinessPhone";
 import { Link } from "react-router-dom";
 import Logo from "../../../assets/images/logo/logo-white.svg";
 import InstagramThumb from "../../../assets/images/v4/instagram-thumb3.png";
@@ -27,7 +28,7 @@ function HeaderSideMenu({ showSideMenu, setShowSideMenu }) {
 							<ul>
 								<li>Give us a call:</li>
 								<li>
-									<a href="">(123) 456-7890</a>
+									<BusinessPhone />
 								</li>
 							</ul>
 						</div>

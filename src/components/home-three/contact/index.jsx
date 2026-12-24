@@ -1,3 +1,4 @@
+import BusinessPhone from "../../common/BusinessPhone";
 import StarShapeHalfImg from "../../../assets/images/v3/star-shape-half2.png";
 import { FadeInStaggerTwo, FadeInStaggerTwoChildren } from "../../animation/FadeInStaggerTwo";
 import ContactForm from "./ContactForm";
@@ -18,10 +19,7 @@ function Contact() {
 								<h3>Contact us directly:</h3>
 								<ul>
 									<li>
-										<a href="tel:088-234-6849">
-											<i className="icon-phone"></i>
-											+088-234-6849
-										</a>
+										<BusinessPhone showIcon />
 									</li>
 									<li>
 										<a href="mailto:example@gmail.com">

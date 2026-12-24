@@ -1,3 +1,4 @@
+import BusinessPhone from "../../common/BusinessPhone";
 import Shape1Img from "../../../assets/images/v1/shape1.png";
 import Star2Img from "../../../assets/images/v1/star2.png";
 
@@ -23,7 +24,7 @@ function FooterContent() {
 					<ul>
 						<li>Give us a call:</li>
 						<li>
-							<a href="tel:+91 9033902332">(+91) 90339 02332</a>
+							<BusinessPhone />
 						</li>
 					</ul>
 				</div>

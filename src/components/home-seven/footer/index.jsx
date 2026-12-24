@@ -1,3 +1,4 @@
+import BusinessPhone from "../../common/BusinessPhone";
 import { Link } from "react-router-dom";
 import LogoDarkImg from "../../../assets/images/logo/logo-dark.svg";
 import FooterBottom from "./FooterBottom";
@@ -26,8 +27,7 @@ function Footer() {
 						</div>
 						<div className="aximo-footer-info-item">
 							<h5>Give us a call:</h5>
-							<a href="tel:456-7890">(123) 456-7890</a>
-							<a href="tel:456-7890">(088) 123-4567</a>
+							<BusinessPhone />
 						</div>
 						<div className="aximo-footer-info-item">
 							<h5>Send us an email:</h5>

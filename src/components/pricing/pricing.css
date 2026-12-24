@@ -1,0 +1,250 @@
+.pricing-page .aximo-breadcrumb {
+	padding: clamp(120px, 10vw, 160px) 0 clamp(40px, 4vw, 68px);
+}
+
+.monthly-plans {
+	--rule: 1px solid #dcdcca;
+	--header-offset: 90px;
+	padding-block: clamp(40px, 5vw, 80px);
+}
+
+.monthly-plans-intro {
+	text-align: center;
+	margin-bottom: clamp(24px, 3vw, 42px);
+}
+
+.monthly-plans-intro h2,
+.plan-terms h2 {
+	font-size: clamp(32px, 4.2vw, 62px);
+	text-wrap: balance;
+	margin-bottom: 16px;
+}
+
+.monthly-plans-intro img {
+	width: 0.8em;
+	vertical-align: baseline;
+	filter: grayscale(1) sepia(1) saturate(2) brightness(0.85);
+}
+
+.monthly-plans-intro p {
+	margin: 0;
+	color: #494939;
+	font-size: clamp(16px, 1.5vw, 19px);
+	line-height: 1.5;
+}
+
+.plan-options {
+	display: none;
+}
+
+.plan-comparison {
+	width: 100%;
+	table-layout: fixed;
+	border-collapse: separate;
+	border-spacing: 0;
+	border: 2px solid var(--heading-color);
+	border-top: 0;
+	border-radius: 22px;
+	background: var(--white-bg);
+	font-size: clamp(16px, 1.25vw, 18px);
+	line-height: 1.45;
+}
+
+.plan-comparison th,
+.plan-comparison td {
+	padding: 18px clamp(16px, 1.6vw, 26px);
+	text-align: left;
+	vertical-align: middle;
+	overflow-wrap: anywhere;
+	text-wrap: pretty;
+}
+
+.plan-comparison thead th {
+	position: sticky;
+	top: var(--header-offset);
+	z-index: 2;
+	background: var(--accent-color);
+	border-block: 2px solid var(--heading-color);
+	padding-block: 24px;
+	font-size: clamp(17px, 1.35vw, 20px);
+	line-height: 1.3;
+}
+
+.plan-comparison thead th:first-child {
+	width: 22%;
+	border-top-left-radius: 20px;
+	background: var(--heading-color);
+	color: var(--light-bg1);
+	font-family: "Syne", sans-serif;
+	font-size: 24px;
+}
+
+.plan-comparison thead th:last-child {
+	border-top-right-radius: 20px;
+}
+
+.plan-comparison thead th + th {
+	border-left: 1px solid #0004;
+	vertical-align: bottom;
+}
+
+.plan-name {
+	display: block;
+	text-wrap: balance;
+}
+
+.plan-rate {
+	display: block;
+	margin-top: 8px;
+	font-size: clamp(28px, 2.6vw, 40px);
+	font-weight: 700;
+	white-space: nowrap;
+	letter-spacing: -0.035em;
+}
+
+.plan-rate small {
+	font-size: 15px;
+	font-weight: 500;
+	letter-spacing: 0;
+}
+
+.plan-comparison tbody th {
+	background: var(--light-bg1);
+	font-weight: 600;
+}
+
+.plan-comparison tbody td {
+	border-left: var(--rule);
+	color: #303027;
+}
+
+.plan-comparison tbody tr + tr > * {
+	border-top: var(--rule);
+}
+
+.plan-comparison tbody tr:last-child th {
+	border-bottom-left-radius: 20px;
+}
+
+.plan-comparison tbody tr:hover > * {
+	background: #fff8dc;
+}
+
+.plan-comparison tbody tr:last-child td:last-child {
+	border-bottom-right-radius: 20px;
+}
+
+.plan-terms {
+	padding-bottom: clamp(50px, 6vw, 100px);
+}
+
+.plan-terms h2 {
+	margin-bottom: 26px;
+}
+
+@media screen and (max-width: 991px) {
+	.monthly-plans {
+		--header-offset: 80px;
+	}
+
+	.plan-terms h2 {
+		text-align: center;
+	}
+
+	.plan-options {
+		position: sticky;
+		top: var(--header-offset);
+		z-index: 3;
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: clamp(6px, 1.8vw, 14px);
+		background: var(--light-bg1);
+		padding-block: 10px 16px;
+	}
+
+	.plan-option {
+		display: grid;
+		gap: 4px;
+		padding: 13px 0;
+		border: 1.5px solid var(--heading-color);
+		border-radius: 14px;
+		background: var(--white-bg);
+		color: var(--heading-color);
+		font-size: clamp(14px, 3vw, 17px);
+		line-height: 1.3;
+		scroll-margin-top: 100px;
+	}
+
+	.plan-option strong {
+		font-size: clamp(18px, 4.8vw, 26px);
+		letter-spacing: -0.03em;
+	}
+
+	.plan-option[aria-pressed="true"] {
+		background: var(--accent-color);
+		box-shadow: 0 3px var(--heading-color);
+	}
+
+	.plan-option:focus-visible {
+		outline: 3px solid #145994;
+		outline-offset: 2px;
+	}
+
+	.plan-comparison [data-selected="false"],
+	.plan-rate {
+		display: none;
+	}
+
+	.plan-comparison thead th {
+		position: static;
+		padding-block: 18px;
+	}
+
+	.plan-comparison thead th:first-child {
+		width: 41%;
+		font-size: 18px;
+	}
+
+	.plan-comparison thead [data-selected="true"] {
+		border-top-right-radius: 20px;
+		vertical-align: middle;
+	}
+
+	.plan-comparison tbody tr:last-child [data-selected="true"] {
+		border-bottom-right-radius: 20px;
+	}
+
+	.plan-comparison th,
+	.plan-comparison td {
+		padding: 14px clamp(10px, 3vw, 22px);
+	}
+
+	.plan-comparison tbody {
+		font-size: clamp(14px, 3.8vw, 17px);
+	}
+
+	.monthly-plans-intro {
+		margin-bottom: 14px;
+	}
+}
+
+@media screen and (max-width: 479px) {
+	.monthly-plans {
+		--header-offset: 60px;
+	}
+
+	.pricing-page + footer a[href^="mailto:"] {
+		overflow-wrap: anywhere;
+	}
+
+	.pricing-page + footer .aximo-title-icon {
+		display: none;
+	}
+}
+
+@media print, (max-height: 480px) {
+	.plan-comparison thead th,
+	.plan-options {
+		position: static;
+	}
+}
